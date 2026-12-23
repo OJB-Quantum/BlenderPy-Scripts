@@ -58,5 +58,7 @@ Also, I have a free Flickr album of some rendered objects available: <https://ww
 
 <img width="800" height="auto" alt="ezgif-87066e6f304f0071" src="https://github.com/user-attachments/assets/6bb17a60-d6b5-43e3-a8ed-dc91ad025539" />
 
+<img width="6000" height="auto" alt="Hydrogen Atomic Orbitals 002" src="https://github.com/user-attachments/assets/912b83b1-2d0d-47d9-8c74-530e19942a4b" />
+
 
 If you need more learning resources on using Blender for scientific purposes, view more resources on the Blender-Common-Tools repository: <https://github.com/OJB-Quantum/Blender-Common-Tools>
